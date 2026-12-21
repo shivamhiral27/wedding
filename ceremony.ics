@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Shivam and Hiral//Wedding Weekend//EN
+BEGIN:VEVENT
+UID:shivam-hiral-2027-ceremony@wedding.example
+DTSTAMP:20261220T180000Z
+DTSTART:20270129T173000Z
+DTEND:20270129T180000Z
+SUMMARY:Shivam Yadav & Hiral Thadeshwar - Garland and ring exchange
+LOCATION:Sri Somesvara Temple\, 95 Mount Soma Boulevard\, Clyde\, NC 287
+ 21
+DESCRIPTION:Wedding muhurat at 12:30 pm ET. Please arrive by 12:15 pm ET
+ . Garland and ring exchange. We look forward to celebrating together.\n
+ Directions at https://srisomesvara.org/visitor/directions/
+END:VEVENT
+END:VCALENDAR
