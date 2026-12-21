@@ -520,6 +520,20 @@ form,#review{margin-top:20px}
 .party .event-actions a{min-height:44px}
 .party a:hover{color:white}
 .party a:focus-visible{outline-color:#ffedbe}
+
+/* Lodging suggestions */
+.stays{max-width:1000px;margin:66px auto 0;padding-top:42px;border-top:1px solid var(--rule)}
+.stays h3{font-size:clamp(35px,4vw,49px);margin:10px 0 13px}
+.stays-intro,.stays-foot{max-width:650px;margin:0 auto;color:#644e43;font-size:15px;line-height:1.6}
+.stay-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px;text-align:left}
+.stay-card{background:#fffaf2;border:1px solid #dfcbb4;padding:24px 22px;display:flex;flex-direction:column;align-items:flex-start}
+.stay-card .day{font-size:10px;letter-spacing:.13em}
+.stay-card h4{font:400 25px/1.12 var(--serif);color:var(--wine);margin:10px 0}
+.stay-card p:not(.day){font-size:14px;line-height:1.5;color:#644e43;margin:0 0 18px}
+.stay-card a{color:var(--wine);font-size:14px;margin-top:auto;min-height:40px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.stays-foot{font-size:13px;margin:19px auto 0}
+@media(max-width:700px){.stay-grid{grid-template-columns:1fr}.stay-card{text-align:center;align-items:center}.stays{margin-top:48px}}
+
 </style>
   
   <noscript><style>.cover-controls,.themes,.pager,.play-all,#music-toggle{display:none}.spread[hidden]{display:grid!important}.spread{margin-bottom:16px}.enlarge{cursor:auto}</style></noscript>
@@ -654,7 +668,7 @@ form,#review{margin-top:20px}
           <p class="place">By the lake</p>
           <p class="address">3024 Buck Horn Road<br>Sevierville, TN 37876</p>
           <a class="show-map" href="https://www.google.com/maps/search/?api=1&amp;query=3024%20Buck%20Horn%20Road%2C%20Sevierville%2C%20TN%2037876" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>View on Google Maps ↗</a>
-          <p class="event-note">Join us for lunch, cake and a little dancing. Please wear comfortable shoes for the stone terraces. We’ll share parking details privately.</p>
+          <p class="event-note">Join us for lunch, cake and a little dancing. <strong>Attire: semi-formal or cocktail.</strong> Please wear comfortable shoes for the stone terraces. We’ll share parking details privately.</p>
           <div class="event-actions">
             <a id="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=3024%20Buck%20Horn%20Road%2C%20Sevierville%2C%20TN%2037876&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Get driving directions to the reception in Google Maps">Get directions ↗</a>
             <a href="data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KQ0FMU0NBTEU6R1JFR09SSUFODQpQUk9ESUQ6LS8vU2hpdmFtIGFuZCBIaXJhbC8vV2VkZGluZyBXZWVrZW5kLy9FTg0KQkVHSU46VkVWRU5UDQpVSUQ6c2hpdmFtLWhpcmFsLTIwMjctcmVjZXB0aW9uQHdlZGRpbmcuZXhhbXBsZQ0KRFRTVEFNUDoyMDI2MTIyMVQwMjU4MDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMTMwVDE4MDAwMFoNCkRURU5EOjIwMjcwMTMwVDIyMDAwMFoNClNVTU1BUlk6U2hpdmFtIFlhZGF2ICYgSGlyYWwgVGhhZGVzaHdhciAtIFdlZGRpbmcgcmVjZXB0aW9uDQpMT0NBVElPTjozMDI0IEJ1Y2sgSG9ybiBSb2FkXCwgU2V2aWVydmlsbGVcLCBUTiAzNzg3Ng0KREVTQ1JJUFRJT046THVuY2ggYW5kIGRhbmNpbmcgYnkgdGhlIGxha2UuIEJZT0IgLSBCcmluZyBZb3VyIE93biBCbGFua2V0LlxuDQogRHJpdmluZyBkaXJlY3Rpb25zXG5odHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvZGlyLz9hcGk9MSZkZXN0aW5hdGlvbj0zMDINCiA0JTIwQnVjayUyMEhvcm4lMjBSb2FkJTJDJTIwU2V2aWVydmlsbGUlMkMlMjBUTiUyMDM3ODc2JnRyYXZlbG1vZGU9ZHJpdmluZw0KVVJMOmh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xJnF1ZXJ5PTMwMjQlMjBCdWNrJTIwSG9ybiUyMFJvDQogYWQlMkMlMjBTZXZpZXJ2aWxsZSUyQyUyMFROJTIwMzc4NzYNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVINCg==" download="Shivam-Hiral-Reception.ics">Add to calendar</a>
@@ -666,6 +680,32 @@ form,#review{margin-top:20px}
         <div><h3>Bring Your Own Blanket</h3>
         <p>We’ll be outdoors by the lake for part of the afternoon. Bring a cozy blanket and a warm layer for the January breeze.</p></div>
       </aside>
+      <div class="stays" aria-labelledby="stays-heading">
+        <p class="eyebrow">For our traveling guests</p>
+        <h3 id="stays-heading">A place to <i>stay</i></h3>
+        <p class="stays-intro">If you’re traveling to celebrate with us, here are a few places to consider near the weekend’s celebrations.</p>
+        <div class="stay-grid">
+          <article class="stay-card">
+            <p class="day">Near Friday’s ceremony · Clyde, NC</p>
+            <h4>Mount Soma Lodging</h4>
+            <p>Cottage and dormitory rooms within walking distance of the temple.</p>
+            <a href="https://mountsoma.lodgify.com/" target="_blank" rel="noopener noreferrer">Explore Mount Soma lodging ↗</a>
+          </article>
+          <article class="stay-card">
+            <p class="day">For Saturday’s reception · Dandridge, TN</p>
+            <h4>Hampton Inn Dandridge</h4>
+            <p>126 Sharon Drive<br>Dandridge, TN 37725</p>
+            <a href="https://www.hilton.com/en/hotels/tysddhx-hampton-dandridge/" target="_blank" rel="noopener noreferrer">Visit hotel website ↗</a>
+          </article>
+          <article class="stay-card">
+            <p class="day">For Saturday’s reception · Dandridge, TN</p>
+            <h4>Holiday Inn Express Dandridge</h4>
+            <p>119 Sharon Drive<br>Dandridge, TN 37725</p>
+            <a href="https://www.ihg.com/holidayinnexpress/hotels/us/en/dandridge/dandl/hoteldetail" target="_blank" rel="noopener noreferrer">Visit hotel website ↗</a>
+          </article>
+        </div>
+        <p class="stays-foot">Please check availability, rates, cancellation policies and driving directions for your dates before booking. Mount Soma requires advance reservations.</p>
+      </div>
     </section>
 
     <section class="photos" id="photos" aria-labelledby="photos-heading">
